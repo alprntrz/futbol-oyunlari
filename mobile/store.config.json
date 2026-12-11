@@ -1,7 +1,7 @@
 {
   "configVersion": 0,
   "apple": {
-    "version": "1.2",
+    "version": "1.3",
     "release": {
       "automaticRelease": true
     },
@@ -26,7 +26,7 @@
         "marketingUrl": "https://alprntrz.github.io/futbol-oyunlari/",
         "supportUrl": "https://alprntrz.github.io/futbol-oyunlari/support.html",
         "privacyPolicyUrl": "https://alprntrz.github.io/futbol-oyunlari/privacy.html",
-        "releaseNotes": "• Tiktako Plus (optional): no end-of-game ads, unlimited practice, a 30-day puzzle archive, free streak repair and the Plus frame.\n• Optional rewarded ads: lift the practice-XP cap, repair a broken streak, double the daily gift. They never touch a match.\n• Friend invites now arrive as notifications (signed-in players, optional).\n• Pitch Chess: draws, 33 seconds to plan, more varied house managers, item effects explained, a smarter \"Best line-up\", stars on the bench and who makes each synergy.\n• Game feel: last-second ticks, a your-turn cue, right/wrong sounds; turn haptics off in Settings.\n• Daily quests for Rondo, Who Am I?, Card Duel and Possession Play.\n• A warning before leaving an online match; steadier rejoining after a dropped connection.\n• Anonymous usage data (optional, Settings > Share usage data).\n• Bug fixes and improvements."
+        "releaseNotes": "• New game: The Spot. A one-on-one penalty shootout: pick a corner in secret, the keeper picks a side. Five kicks each, then sudden death. Play online, with a friend or against the computer.\n• Arabic language with right-to-left layout and player names you can search in Arabic.\n• Tic-Tac-Toe: after a series, ask your opponent for a rematch; they can accept or decline.\n• Rate the app and Tell a friend in Settings.\n• Possession Play: claimed squares show clearly again.\n• Card Duel: fresh suggestions every draft and a Reset squad button.\n• Bug fixes and improvements."
       },
       "tr": {
         "title": "Tiktako: Futbol Bilgi Oyunu",
@@ -49,7 +49,7 @@
         "marketingUrl": "https://alprntrz.github.io/futbol-oyunlari/",
         "supportUrl": "https://alprntrz.github.io/futbol-oyunlari/support.html",
         "privacyPolicyUrl": "https://alprntrz.github.io/futbol-oyunlari/privacy.html",
-        "releaseNotes": "• Tiktako Plus (isteğe bağlı): oyun sonu reklamı yok, sınırsız antrenman, 30 günlük bulmaca arşivi, ücretsiz seri onarımı ve Plus çerçevesi.\n• İsteğe bağlı ödüllü reklamlar: antrenman XP sınırını kaldır, bozulan seriyi onar, günlük hediyeyi ikiye katla. Maçlara hiçbir etkisi yok.\n• Arkadaş davetleri artık bildirimle geliyor (giriş yapanlar, isteğe bağlı).\n• Taktik Tahtası: beraberlik, plan için 33 saniye, daha çeşitli rakip menajerler, eşyaların ne işe yaradığı, daha akıllı \"En iyi diziliş\", yedekte yıldızlar ve sinerjiyi kimlerin sağladığı.\n• Oyun hissi: son saniye tıkırtıları, sıra sende uyarısı, doğru/yanlış sesleri; titreşimi Ayarlar'dan kapatabilirsin.\n• Rondo, Ben Kimim?, Kart Düellosu ve Possession Play için günlük görevler.\n• Online maçtan çıkarken uyarı; bağlantı kopunca odana daha sağlam geri dönüş.\n• Anonim kullanım verisi (isteğe bağlı, Ayarlar > Kullanım verisi paylaş).\n• Hata düzeltmeleri ve iyileştirmeler."
+        "releaseNotes": "• Yeni oyun: Beyaz Nokta. Bire bir penaltı atışları: köşeni gizlice seç, kaleci de bir taraf seçer. Beşer atış, sonra seri penaltılar. Online, arkadaşınla ya da bilgisayara karşı oyna.\n• Arapça dil desteği: sağdan sola düzen ve Arapça futbolcu araması.\n• XOX: seri bitince rakibine rövanş teklif et; o kabul eder ya da reddeder.\n• Ayarlar'a Uygulamayı puanla ve Arkadaşına öner eklendi.\n• Possession Play: alınan kareler yeniden net görünüyor.\n• Kart Düellosu: her kadro kurulumunda yeni öneriler ve Kadroyu sıfırla düğmesi.\n• Hata düzeltmeleri ve iyileştirmeler."
       },
       "ar-SA": {
         "title": "Tiktako: اسئلة كرة قدم",
@@ -73,7 +73,7 @@
         "marketingUrl": "https://alprntrz.github.io/futbol-oyunlari/",
         "supportUrl": "https://alprntrz.github.io/futbol-oyunlari/support.html",
         "privacyPolicyUrl": "https://alprntrz.github.io/futbol-oyunlari/privacy.html",
-        "releaseNotes": "• Tiktako Plus (اختياري): بدون إعلانات نهاية اللعبة، تدريب بلا حدود، أرشيف ألغاز لمدة 30 يومًا، إصلاح السلسلة مجانًا وإطار Plus.\n• إعلانات بمكافأة اختيارية: ارفع حد نقاط التدريب، أصلح سلسلة منقطعة، ضاعف الهدية اليومية. لا تؤثر أبدًا على المباريات.\n• دعوات الأصدقاء تصل الآن كإشعارات (للمسجلين، اختياري).\n• شطرنج الملعب: التعادل، 33 ثانية للتخطيط، مدربون منافسون أكثر تنوعًا، شرح تأثير العناصر، \"أفضل تشكيلة\" أذكى، النجوم على دكة البدلاء ومن يصنع كل تناغم.\n• إحساس اللعب: تكتكة الثواني الأخيرة، تنبيه دورك، أصوات الإجابة الصحيحة والخاطئة؛ يمكنك إيقاف الاهتزاز من الإعدادات.\n• مهام يومية لروندو ومن أنا؟ ومبارزة البطاقات والاستحواذ.\n• تحذير قبل مغادرة مباراة أونلاين؛ عودة أكثر ثباتًا بعد انقطاع الاتصال.\n• بيانات استخدام مجهولة (اختيارية، الإعدادات > مشاركة بيانات الاستخدام).\n• إصلاح أخطاء وتحسينات."
+        "releaseNotes": "• لعبة جديدة: نقطة الجزاء. ركلات ترجيح وجهًا لوجه: اختر زاويتك سرًا، والحارس يختار جهة. خمس ركلات لكل لاعب ثم الموت المفاجئ. العب أونلاين أو مع صديق أو ضد الكمبيوتر.\n• اللغة العربية مع تخطيط من اليمين إلى اليسار والبحث عن اللاعبين بالعربية.\n• إكس أو: بعد انتهاء السلسلة اطلب مباراة ثأرية من منافسك، ويمكنه القبول أو الرفض.\n• قيّم التطبيق وأخبر صديقًا في الإعدادات.\n• الاستحواذ: المربعات المكتسبة تظهر بوضوح مجددًا.\n• مبارزة البطاقات: اقتراحات جديدة في كل تشكيلة وزر إعادة ضبط التشكيلة.\n• إصلاح أخطاء وتحسينات."
       }
     },
     "advisory": {
