@@ -9,7 +9,7 @@ import { haptic, useClockTicks } from "~/lib/haptics";
 import { useI18n } from "~/lib/i18n";
 import { play } from "~/lib/sound";
 import type { SpotMatch } from "~/lib/spotMatch";
-import { C, F, GAME, R, T } from "~/lib/theme";
+import { C, F, GAME, LTR, R, T } from "~/lib/theme";
 
 import { Text } from "./Text";
 import { Button, Icon, Tap } from "./ui";
@@ -68,7 +68,7 @@ function Pitch({ w, h, kicker, shot, dive, reveal, outcome, good }: { w: number;
   const ballStyle = useAnimatedStyle(() => ({ transform: [{ translateX: ballX.get() }, { translateY: ballY.get() }, { scale: ballScale.get() }] }));
 
   return (
-    <View style={{ width: w, height: h }}>
+    <View style={[{ width: w, height: h }, LTR]}>
       <Image source={NOKTA.pitch} style={{ position: "absolute", left: imgX, top: imgY, width: imgW, height: imgH }} />
       <Animated.View pointerEvents="none" style={[styles.sprite, { left: w / 2 - keeperH / 2, top: imgY + GOAL.line * imgH - keeperH, width: keeperH, height: keeperH }, keeperStyle]}>
         <Image source={NOKTA.keeper[spotOther(kicker)]} style={{ width: keeperH, height: keeperH }} resizeMode="contain" />
@@ -167,7 +167,7 @@ export function SpotBoard({ m, footer }: { m: SpotMatch; footer?: React.ReactNod
           <View style={styles.track}>
             <View style={[styles.fill, { width: `${((secs ?? 0) * 1000 * 100) / SPOT_PICK_MS}%` }]} />
           </View>
-          <View style={styles.picks}>
+          <View style={[styles.picks, LTR]}>
             {SPOT_DIRS.map((d) => (
               <Tap
                 key={d}
@@ -178,7 +178,7 @@ export function SpotBoard({ m, footer }: { m: SpotMatch; footer?: React.ReactNod
                 accessibilityState={{ selected: m.mine === d, disabled: !canPick }}
                 style={[styles.pick, m.mine === d && styles.pickOn, !canPick && m.mine !== d && { opacity: 0.45 }]}
               >
-                <Icon name={PICK_ICON[d]} size={24} color="white" fallback={ARROW[d]} />
+                <Icon physical name={PICK_ICON[d]} size={24} color="white" fallback={ARROW[d]} />
                 <Text style={styles.pickText}>{label[d]}</Text>
               </Tap>
             ))}
